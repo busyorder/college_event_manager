@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="12dp"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_card"
+    android:layout_marginBottom="8dp">
+
+    <!-- Row 1 : Name + Roll + Delete -->
+    <LinearLayout
+        android:orientation="horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <EditText
+            android:id="@+id/et_student_name"
+            android:hint="Student Name"
+            android:layout_weight="1"
+            android:textColor="@color/black"
+            android:background="@drawable/bg_input"
+            android:padding="10dp"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:textColorHint="@color/black"/>
+
+        <EditText
+            android:id="@+id/et_student_roll"
+            android:hint="Roll No"
+            android:layout_marginStart="8dp"
+            android:background="@drawable/bg_input"
+            android:padding="10dp"
+            android:textColor="@color/black"
+            android:layout_width="110dp"
+            android:layout_height="wrap_content"
+            android:textColorHint="@color/black"/>
+
+        <ImageButton
+            android:id="@+id/btn_remove"
+            android:src="@android:drawable/ic_delete"
+            android:background="@android:color/transparent"
+            android:tint="#D32F2F"
+            android:layout_marginStart="6dp"
+            android:layout_width="40dp"
+            android:layout_height="40dp"/>
+    </LinearLayout>
+
+    <!-- Row 2 : Department + Year -->
+    <LinearLayout
+        android:orientation="horizontal"
+        android:layout_marginTop="8dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <Spinner
+            android:id="@+id/sp_student_department"
+            android:layout_weight="1"
+            android:layout_width="0dp"
+            android:autofillHints="Department"
+            android:textColorHint="@color/black"
+            android:layout_height="wrap_content"/>
+
+        <Spinner
+            android:id="@+id/sp_student_year"
+            android:layout_marginStart="8dp"
+            android:layout_weight="1"
+            android:layout_width="0dp"
+            android:autofillHints="Year"
+            android:textColorHint="@color/black"
+            android:layout_height="wrap_content"/>
+    </LinearLayout>
+
+</LinearLayout>

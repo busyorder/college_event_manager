@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "204207411408",
+    "firebase_url": "https://college-event-manager-42dd1-default-rtdb.firebaseio.com",
+    "project_id": "college-event-manager-42dd1",
+    "storage_bucket": "college-event-manager-42dd1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:204207411408:android:95b90f523f0e0962480ed5",
+        "android_client_info": {
+          "package_name": "com.busyorder.collegeeventmanager"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBJOf7XAcrgdE_on1KGaRzoITyPnIe_kps"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

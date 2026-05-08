@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string-array name="department_list">
+        <item>Select Department</item>
+        <item>Computer Science</item>
+        <item>Information Technology</item>
+        <item>Electronics and Communication</item>
+        <item>Electrical and Electronics</item>
+        <item>Mechanical Engineering</item>
+        <item>Civil Engineering</item>
+        <item>Artificial Intelligence &amp; Data Science</item>
+        <item>Computer Science (Cyber Security)</item>
+        <item>Business Administration</item>
+        <item>Commerce</item>
+        <item>Arts &amp; Science</item>
+    </string-array>
+
+    <string-array name="year_list">
+        <item>Select Year</item>
+        <item>I Year</item>
+        <item>II Year</item>
+        <item>III Year</item>
+    </string-array>
+
+
+</resources>

@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FAFAFA">
+
+    <!-- ================= Toolbar ================= -->
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/topAppBar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:backgroundTint="#1565C0"
+        android:elevation="4dp"
+        app:title="College Event Manager"
+        app:titleTextColor="@color/purple_500"
+        app:titleCentered="true"
+        app:navigationIcon="@drawable/event_logo" />
+
+    <!-- ================= Content ================= -->
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="?attr/actionBarSize"
+        android:padding="10dp">
+
+        <!-- 🔍 Search row -->
+        <LinearLayout
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical">
+
+            <!-- Search box with date icon inside -->
+            <EditText
+                android:id="@+id/etSearch"
+                android:hint="Search"
+                android:padding="12dp"
+                android:background="@drawable/input_bg"
+                android:drawableEnd="@drawable/ic_date"
+                android:drawablePadding="8dp"
+                android:layout_weight="1"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"/>
+
+            <!-- 🔎 Search button -->
+            <Button
+                android:id="@+id/btnSearch"
+                android:text="Search"
+                android:layout_marginStart="8dp"
+                android:padding="12dp"
+                android:backgroundTint="#1565C0"
+                android:textColor="@android:color/white"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+
+        </LinearLayout>
+
+        <!-- 📋 RecyclerView for events -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recycler"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:clipToPadding="false"
+            android:paddingTop="10dp"
+            android:scrollbars="vertical" />
+
+    </LinearLayout>
+
+    <!-- ================= Floating Add Button ================= -->
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/fab_add"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:contentDescription="Add Event"
+        android:layout_gravity="bottom|end"
+        android:layout_margin="20dp"
+        app:backgroundTint="#1565C0"
+        app:tint="@android:color/white"
+        app:srcCompat="@drawable/ic_add_event"
+        app:elevation="6dp" />
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>
